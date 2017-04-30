@@ -11,4 +11,14 @@ Per creare un THREAD bisogna implementare una classe runneble e scrivere la sequ
 - Per avviare un THREAD bisogna scrivere "nomeThread.start();", questo permetterò di eseguire le istruzioni scritte nel run()
 - Per bloccare un THREAD prima che finisca le istruzioni da eseguire bisogna scrivere "nomeThread.interrupt()"
 - Per mettere in attesa il programma principale affinche il THREAD finisca le sue istruzioni bisogna scrivere "nomeThread.join()"
-- Per interrompere un THREAD per un tempo determinato bisogna scrivere TimeUnit.MILLISECONDS.sleep(tempo) 
+- Per interrompere un THREAD per un tempo determinato bisogna scrivere "TimeUnit.MILLISECONDS.sleep(tempo)"
+## Numeri random
+I numeri random possono essere creati in diversi modi. Il metodo che ho utilizzato per crearli è:
+<br>
+Random rand = new Random();
+<br>
+int j = nMin;
+<br>
+int n = nMax-j;
+<br>
+int v = rand.nextInt(n)+j; 
