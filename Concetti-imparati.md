@@ -1,4 +1,4 @@
-# Esercizio 1
+![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/Esercizio-1/Immagine.png)# Esercizio 1
 ## Con questo esercizio ho imparato:
 - creare ed utilizzare i THREAD
 - creare numeri random compresi tra 2 numeri.
