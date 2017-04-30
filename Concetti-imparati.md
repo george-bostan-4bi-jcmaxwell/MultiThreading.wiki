@@ -1,4 +1,4 @@
-![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/Esercizio-1/Immagine.png)# Esercizio 1
+# Esercizio 1
 ## Con questo esercizio ho imparato:
 - creare ed utilizzare i THREAD
 - creare numeri random compresi tra 2 numeri.
@@ -28,3 +28,4 @@ int k = random.nextInt(n) + j;
 Questo permette di creare dei numeri random compresi tra 2 numeri.
 ## Risultato finale
 Il risultato che si può vedere dopo aver avviato il programma è: 
+![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/Esercizio-1/Immagine.png)
