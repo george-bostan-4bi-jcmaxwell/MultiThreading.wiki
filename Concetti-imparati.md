@@ -6,4 +6,9 @@
 Un thread è una suddivisione di un processo in due o più sottoprogrammi che vengono eseguiti contemporaneamente al programma principale. 
 <br>
 Per creare un THREAD bisogna implementare una classe runneble e scrivere la sequente riga di codice: 
-"Thread nomeThread = new Thread (new classe(parametri));"
+"Thread nomeThread = new Thread (new classe(parametri));".
+## Come utilizzare i THREADs
+- Per avviare un THREAD bisogna scrivere "nomeThread.start();", questo permetterò di eseguire le istruzioni scritte nel run()
+- Per bloccare un THREAD prima che finisca le istruzioni da eseguire bisogna scrivere "nomeThread.interrupt()"
+- Per mettere in attesa il programma principale affinche il THREAD finisca le sue istruzioni bisogna scrivere "nomeThread.join()"
+- Per interrompere un THREAD per un tempo determinato bisogna scrivere TimeUnit.MILLISECONDS.sleep(tempo) 
