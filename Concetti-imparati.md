@@ -15,10 +15,16 @@ Per creare un THREAD bisogna implementare una classe runneble e scrivere la sequ
 ## Numeri random
 I numeri random possono essere creati in diversi modi. Il metodo che ho utilizzato per crearli è:
 <br>
-Random rand = new Random();
+import java.util.Random;
 <br>
-int j = nMin;
+Random random = new Random();
 <br>
-int n = nMax-j;
+int j = numeroMinore;
 <br>
-int v = rand.nextInt(n)+j; 
+int n = numeroMaggiore - j;
+<br>
+int k = random.nextInt(n) + j; 
+<br>
+Questo permette di creare dei numeri random compresi tra 2 numeri.
+## Risultato finale
+Il risultato che si può vedere dopo aver avviato il programma è: 
