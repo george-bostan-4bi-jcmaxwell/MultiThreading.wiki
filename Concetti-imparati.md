@@ -31,3 +31,13 @@ Il risultato che si può vedere dopo aver avviato il programma è:
 <br>
 ![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/Esercizio-1/Immagine.png)
 # Esercizio 2
+## Con questo esercizio ho imparato:
+- creare e utilizzare i monitor
+- utilizzare il metodo Syncronized
+## Monitor
+Permette di controllare l'interazione tra i vari THREADs.
+## Syncronized
+Questo metodo permette ai vari THREADs di evitare i conflitti.
+## Risultato finale
+Il risultato che si può vedere dopo aver avviato il programma è: 
+<br>
