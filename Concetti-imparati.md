@@ -41,3 +41,4 @@ Questo metodo permette ai vari THREADs di evitare i conflitti.
 ## Risultato finale
 Il risultato che si può vedere dopo aver avviato il programma è: 
 <br>
+![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/esercizio-2/Cattura.PNG)
