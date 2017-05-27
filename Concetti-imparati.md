@@ -37,7 +37,7 @@ Il risultato che si può vedere dopo aver avviato il programma è:
 ## Monitor
 I monitor (detti anche semafori) permettono di controllare l'interazione tra i vari THREADs gestendo le risorse condivise dove si possono verificare dei conflitti (utilizzando la parola syncronized).
 ## Syncronized
-Questa parola permette di evitare i conflitti facendo in modo di non eseguire un metodo più volte contemporaneamente e dunque permettendo dunque di utilizzare una sola risorsa condivisa tra più THREADs (se un thread sta utilizzando una risorsa essa viene bloccata evitando altri accessi).
+Questa parola permette di evitare i conflitti facendo in modo di non eseguire un metodo più volte contemporaneamente e permettendo dunque di utilizzare una sola risorsa condivisa tra più THREADs (se un thread sta utilizzando una risorsa essa viene bloccata evitando altri accessi).
 ## Risultato finale
 Il risultato che si può vedere dopo aver avviato il programma è: 
 <br>
