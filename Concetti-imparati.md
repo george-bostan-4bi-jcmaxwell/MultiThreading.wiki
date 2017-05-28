@@ -44,4 +44,5 @@ Il risultato che si può vedere dopo aver avviato il programma è:
 ![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/esercizio-2/Cattura.PNG)
 <br>
 Se si toglie la parola syncronized i THREADs mentre cercano di accedere alle risorse vanno in conflitto generando quindi un risultato sbagliato nonostante le condizioni si avverano (TOE viene dopo TAC).
+<br>
 ![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/master/senza%20syncronized.PNG)
