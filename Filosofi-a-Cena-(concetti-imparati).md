@@ -6,6 +6,7 @@
 - ad utilizzare ENUM
 ## WAIT
 Il metodo WAIT è un metodo bloccante che sospende il thread corrente e lo aggiunge alla coda d’attesa di thread. Un thread che chiama questo metodo viene sospeso finché un altro thread non chiama notify() o notifyAll() su quello stesso oggetto. Viene temporaneamente rilasciato così il blocco e altri thread possono entrare. Questo metodo solleva l’eccezione InterruptedException se interrotto.
+<br>
 Esempio:
 <br>
 public void wait() throws InterruptedException;
