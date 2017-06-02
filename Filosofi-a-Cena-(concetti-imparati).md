@@ -4,6 +4,7 @@ L'esercizio dei filosofi a cena è un esempio che spiega un comune problema di c
 <br>
 <br>
 Ci sono cinque filosofi seduti ad una tavola rotonda dove ognuno ha un piatto di spaghetti davanti, una forchetta a destra e una forchetta a sinistra. La vita di un filosofo si alterna tra mangiare e pensare, dunque ognuno di loro ha bisogno di due forchette per mangiare, ma che le forchette vengono prese una per volta. Dopo aver preso due forchette il filosofo mangia e una volta finito lascia le forchette e ricomincia a pensare. 
+![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/Esercizio-3/filosofi%20a%20cena.png)
 <br>
 <br>
 La situazione delle forchette è analoga al blocco di risorse limitate nella programmazione (concorrenza). Il fatto di bloccare una risorsa permette l'accesso da parte di un programma o di una sola porzione di programma alla volta. Se la risorsa richiesta da un programma è già stata bloccata, il programma aspetta fino a quando la risorsa si sblocca. Se il blocco coinvolge più di una risorsa, è possibile che in alcune circostanze si verifichi un deadlock (situazione, vista anche come un paradosso, in cui due o più processi si bloccano perché aspettano che uno esegua una certa azione che serve all'altro e viceversa che non può essere risolta, ma si può prevenire). 
