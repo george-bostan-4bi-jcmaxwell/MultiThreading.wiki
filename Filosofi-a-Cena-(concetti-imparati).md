@@ -28,5 +28,10 @@ Si dichiarano così:
 <br>
 - public void notify();
 - public void notifyAll();
-<br>
 ## ENUM
+ENUM vincola le variabili ad assumere un insieme limitato e fissato di valori scelti dal programmatore. Dunque senza dover ricorrere alla mediazione di costanti intere ma definendo soltanto un insieme di valori predefiniti.
+<br>
+Viene in genere definito all'interno di uno spazio dei nomi in modo che tutte le classi  possano accedervi con la stessa facilità. Può comunque anche essere annidato all'interno di una classe o di uno struct.
+<br>
+Il compilatore per ogni classe ENUM crea un metodo statico che ritorna un array contenente tutti i valori possibili che le variabili potranno assumere e che saranno di tipo ENUM.
+
