@@ -12,7 +12,7 @@ La situazione delle forchette è analoga al blocco di risorse limitate nella pro
 È situazione, vista anche come un paradosso, in cui due o più processi si bloccano perché aspettano che uno esegua una certa azione che serve all'altro e viceversa che non può essere risolta, ma si può prevenire.
 ## Starvation
 È la continua impossibilità da parte di un processo di ottenere le risorse di cui necessita per essere eseguito (possono essere sia hardware che software). 
-## Con questo esercizio ho imparato:
+# Con questo esercizio ho imparato:
 - ad utilizzare WAIT()
 - ad utilizzare NOTIFY()
 - ad utilizzare NOTIFYALL()
