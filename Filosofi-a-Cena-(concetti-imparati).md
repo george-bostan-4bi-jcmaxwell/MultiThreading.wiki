@@ -3,7 +3,7 @@
 L'esercizio dei filosofi a cena è un esempio che spiega un comune problema di controllo di sincronizzazione fra processi.
 <br>
 <br>
-Ci sono cinque filosofi seduti ad una tavola rotonda dove ognuno ha un piatto di spaghetti davanti, una forchetta a destra e una forchetta a sinistra. La vita di un filosofo si alterna tra mangiare e pensare, dunque ognuno di loro ha bisogno di due forchette per mangiare, ma che le forchette vengono prese una per volta. Dopo aver preso due forchette il filosofo mangia e una volta finito lascia le forchette e ricomincia a pensare. 
+Ci sono cinque filosofi seduti ad una tavola rotonda dove ognuno ha un piatto di spaghetti davanti, una forchetta a destra e una forchetta a sinistra. La vita di un filosofo si alterna tra mangiare e pensare, dunque ognuno di loro ha bisogno di due forchette per mangiare. Dopo aver preso due forchette il filosofo mangia e una volta finito lascia le forchette e ricomincia a pensare. 
 ![](https://github.com/george-bostan-4bi-jcmaxwell/MultiThreading/blob/Esercizio-3/filosofi%20a%20cena.png)
 <br>
 <br>
