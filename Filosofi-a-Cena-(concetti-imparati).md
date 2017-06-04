@@ -19,7 +19,7 @@ Il metodo WAIT è un metodo bloccante che sospende il thread corrente e lo aggiu
 Si dichiara così:
 <br>
 <br>
-public void wait() throws InterruptedException;
+- public void wait() throws InterruptedException;
 <br>
 ## NOTIFY e NOTIFYALL
 Il metodo NOTIFY risveglia un thread scelto casualmente tra quelli sospesi sull'oggetto in attesa di notifica. Mentre il metodo NOTIFYALL risveglia tutti i thread sospesi sull'oggetto in attesa di notifica che competeranno per acquisire il lock. La differenza dunque è che NOTIFY risveglia soltanto un singolo thread (sempre casualmente), mentre NOTIFYALL risveglia tutti i thread.
@@ -27,9 +27,9 @@ Il metodo NOTIFY risveglia un thread scelto casualmente tra quelli sospesi sull'
 Si dichiarano così:
 <br>
 <br>
-public void notify();
+- public void notify();
 <br>
 <br>
-public void notifyAll();
+- public void notifyAll();
 <br>
 ## ENUM
