@@ -29,7 +29,6 @@ Si dichiarano così:
 <br>
 - public void notify();
 <br>
-<br>
 - public void notifyAll();
 <br>
 ## ENUM
